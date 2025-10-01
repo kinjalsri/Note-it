@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+
+body {
+    font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+    background: url("images/bear.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+h1 {
+
+    margin-bottom: 20px;
+    color: #ea2873;
+    text-align: center;
+    font-size: 36px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: 'Courier New', Courier, monospace;
+    border: 2px solid rgb(252, 252, 252);
+    background-color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    margin: 10px;
+    ;
+
+
+
+
+}
+
+#notes {}
+
+.editor {
+    width: 800px;
+    height: 60vh;
+    border: 2px solid rgb(233, 106, 172);
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0, 0, 10, 0.8);
+    border-radius: 0 10px 10px 0;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+
+}
+
+button {
+    font-size: 1rem;
+    /* instead of 16px */
+    padding: 0.6em 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #cd4381;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    box-shadow: 0 4px #e29bce;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    background-color: #f8a2cd;
+}
+
+button:active {
+    box-shadow: 0 2px #d1387d;
+    transform: translateY(2px);
+}
+
+/* darkmode class */
+.dark-mode {
+    background: url("images/pinkHearts.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+/* Headings in dark mode */
+.dark-mode h1 {
+    color: #030203;
+    text-shadow: none;
+    background-color: rgb(211, 50, 125);
+    border: none;
+    ;
+
+}
+
+
+
+.dark-mode .editor {
+    background-color: #1e1e1e;
+    border-color: #e2488d;
+    color: #eaeaea;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+
+.dark-mode button {
+    background-color: #444;
+    color: #fff;
+    box-shadow: 0 4px #e2488d;
+}
+
+.dark-mode button:hover {
+    background-color: #666;
+}
+
+.blue-mode {
+
+    background: url("images/bluecover.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+/* Headings in dark mode */
+.blue-mode h1 {
+    color: #030203;
+    text-shadow: none;
+    background-color: rgb(142, 177, 223);
+    border: none;
+    ;
+
+}
+
+
+.blue-mode .editor {
+    background-color: #fffcd1;
+    border-color: #6abeee;
+    color: #171616;
+    box-shadow: 0 0 10px rgba(42, 189, 219, 0.3);
+}
+
+
+.blue-mode button {
+    background-color: #444;
+    color: #fff;
+    box-shadow: 0 4px #72e1e5;
+}
+
+.blue-mode button:hover {
+    background-color: #666;
+}
+
+.pink-high {
+    background-color: rgb(230, 166, 192);
+    color: #030203;
+}
+
+.bold-text {
+    font-weight: bold;
+}
+
+
+
+/* For tablets and smaller devices */
+@media (max-width: 800px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .editor {
+        width: 400px;
+        height: 50vh;
+        font-size: 14px;
+    }
+
+
+    .buttons {
+        grid-template-columns: repeat(2, 1fr);
+        /* shrink to 2 columns */
+    }
+}
+
+/* For very small screens (phones) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .editor {
+        width: 300px;
+        height: 40vh;
+        font-size: 12px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr;
+        align-items: center;
+        /* stack buttons in 1 column */
+    }
+
+    button {
+        font-size: 14px;
+        padding: 3px;
+        width: 90%;
+
+    }
+}
